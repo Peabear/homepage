@@ -57,11 +57,14 @@ img[alt="Buchcover von Lohmarer Mundart in Reim und Prosa"] {
   </a>
 </div>
 
+
 ## Belebung des Ääzebärtreibens im Lohmarer Karneval
+
 Im Jahr 1976, als die KG „Ahl Jecke“ mit Balthasar („Bältes“) und Anneliese Krieger das Prinzenpaar stellte, kam dem Ur-Karnevalisten Horst-Dieter Höndgesberg (genannt „Flönz“) die Idee, das Ääzebärtreiben in Lohmar wiederzubeleben. Am 2. März 1976 zogen Horst-Dieter Höndgesberg im Bärenfell und weitere Begleiter los, um den Brauch mit „Ääzebär-Knöllchen“ zu reaktivieren, womit 84,50 DM eingenommen wurden. In den Folgejahren unterstützte Bernd Palm das Brauchtum, und weitere Treiber schlossen sich an.
 
 
 ## Gründung des „Ääzebär“ e.V. Lohmar
+
 Bis zum Mai 2008 war der Ääzebär dem Vereinskomitee Lohmar angegliedert. In diesem Jahr gründete sich der neue Verein „Ääzebär“ e.V. Lohmar, um den Erhalt dieses traditionellen Brauches für die Zukunft dauerhaft sicherzustellen. Der Verein ist in das in das Vereinsregister beim Amtsgericht Siegburg eingetragen, als gemeinnützig anerkannt und Mitglied im Vereinskomitee Lohmar e.V.
 
 

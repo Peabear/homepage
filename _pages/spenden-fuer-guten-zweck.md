@@ -24,7 +24,6 @@ Seit 2007 sind auf diese Weise bereits über {{ site.data.peabear.income }} EUR 
 {: .notice--success}
 
 
-
 ## Spenden beim Ääzebärtreiben an Veilchendienstag
 
 Auf das Kommando "Bär, donn danze" werden Spenden für einen gemeinnützigen Zweck gesammelt, indem „Knöllchen“ an Passanten und Geschäftsleute verteilt werden. Daneben beteiligen sich auch namhafte Lohmarer Firmen mit einer Spende am Ääzebärtreiben.
@@ -34,7 +33,6 @@ Unsere ehrenamtlichen Sammlerinnen und Sammler sind während des Ääzebärtreib
 ![„Ääzebär-Knöllchen“ - dient gleichzeitig als vereinfachter Spendennachweis zur Vorlage beim Finanzamt]({{ site.baseurl }}/assets/images/knoellchen.png "„Ääzebär-Knöllchen“ - dient gleichzeitig als vereinfachter Spendennachweis zur Vorlage beim Finanzamt"){: style="max-width: 200px; display: block; margin: 0 auto;"} 
 „Ääzebär-Knöllchen“ - dient gleichzeitig als vereinfachter Spendennachweis zur Vorlage beim Finanzamt
 {: .text-center}
-
 
 
 ## Spenden per Banküberweisung

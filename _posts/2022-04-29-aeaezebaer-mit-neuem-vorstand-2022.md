@@ -14,5 +14,3 @@ Bei der Mitgliederversammlung des Ääzebär e.V. wurde heute der Vorstand wie f
 - 2\. Vorsitzender: Peter Drossard
 - Kassiererin: Beatrix Marunde
 - Schriftführer: Harald Kreisel
- 
-(nm)

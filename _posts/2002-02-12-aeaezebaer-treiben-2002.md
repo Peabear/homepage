@@ -12,7 +12,6 @@ header:
 bear: "Gertrud Lennartz"
 ---
 
-
 Hier ein paar Fotos vom Ääzebärtreiben 2002. Im Bären war Gertrud Lennartz.
 
 

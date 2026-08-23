@@ -11,6 +11,7 @@ header:
   overlay_filter: 0.5 # Darkens the image (0.1 to 1.0) to keep the text readable
 ---
 
+
 Hier zwei Fotos aus unbekannten Jahren. Vielleicht erinnert sich ja einer der Treiber, wann das war...
 
 

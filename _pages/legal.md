@@ -8,6 +8,7 @@ sitemap: false
 search: false
 ---
 
+
 ## Impressum
 
 ### Anschrift & Kontakt
@@ -19,8 +20,6 @@ Scharrenbroicher Straße 61b
 Telefon: (02205) 92 04 346  
 E-Mail: [{{ site.email }}](mailto:{{ site.email }})  
 Web: [{{ '/' | absolute_url }}]({{ '/' | absolute_url }})
-
-
 
 ### Gesetzliche Vertretung
 Vertretungsberechtigter Vorstand nach § 26 BGB:
