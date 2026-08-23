@@ -9,6 +9,7 @@ header:
 income: 100
 ---
 
+
 <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 20px;">
   <a href="{{ '/assets/images/2017-02-14/170214_bsl10.jpg' | relative_url }}" style="width: 45%; min-width: 250px;">
     <img src="{{ '/assets/images/2017-02-14/170214_bsl10.jpg' | relative_url }}" alt="Mitglieder des Vereinskomitees Lohmar e. V., des „Ääzebär“ e. V. Lohmar, das Birker Prinzenpaar mit Adjutanten, das Dreigestirn (Freiwillige Feuerwehr Lohmar) mit Adjutant, umrahmen die Mitglieder des Vorstandes der BürgerStiftungLohmar" style="width: 100%; border-radius: 4px; box-shadow: 0 1px 3px rgba(0,0,0,0.15);">

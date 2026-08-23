@@ -49,4 +49,3 @@ Bürgermeister Horst Krybus an der Spendendose
 ![Peter Drossard verkündet das Spendenergebnis im Zelt der „Ahl Jecke“]({{ site.baseurl }}/assets/images/2016-02-09/IMG_0614.jpg "Peter Drossard verkündet das Spendenergebnis im Zelt der „Ahl Jecke“")  
 Peter Drossard verkündet das Spendenergebnis im Zelt der „Ahl Jecke“
 {: .text-center}
-
