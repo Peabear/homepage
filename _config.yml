@@ -1,12 +1,14 @@
 title: "Ääzebär e.V. Lohmar"
 subtitle: "Fastelovend mit Hätz un Haltung &ndash; Brauchtum erleben und Jutes tun."
 description: "Der Ääzebär e.V. Lohmar ist ein gemeinnütziger Verein. Wir sammeln Spenden und unterstützen verschiedene lokale, wohltätige sowie gemeinnützige Initiativen direkt hier in Lohmar."
-og_image: /assets/images/ab-logo_w.jpg # image used when sharing links. Can be a logo or portait. ATTENTION: also check og_image when updating!
+og_image: /assets/images/ab-logo_w.png # image used when sharing links. Can be a logo or portait. ATTENTION: also check og_image when updating!
 
 url: "https://peabear.github.io" # ATTENTION: Also check social-links when changing!
 baseurl: "/homepage" # ATTENTION: check links within this config (e.g. in footer) when changing!
 
 minimal_mistakes_skin: "aqua" # "default" "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
+theme_color: "#1A6FB0" # menu color of the "aqua" skin
+background_color: "#F3F6F6" # background color of the "aqua" skin
 search: true
 
 # Build settings
@@ -60,7 +62,7 @@ defaults:
       related: false # Enables the "You May Also Enjoy" section. Displays similar posts here (based on shared tags or categories).
       author_profile: true
       header:
-        teaser: "/assets/images/ab-logo_w.jpg"
+        teaser: "/assets/images/ab-logo_w.png"
   # _pages
   - scope:
       path: "_pages"
@@ -75,7 +77,7 @@ email: vorstand@aeaezebaer.de # ATTENTION: Also check mail adress in author-info
 author:
   name: "Ääzebär e.V. Lohmar"
   #bio    : "TODO Bio"
-  avatar: /assets/images/ab-logo_w.jpg # Path to photo. ATTENTION: also check og_image when updating!
+  avatar: /assets/images/ab-logo_w.png # Path to photo. ATTENTION: also check og_image when updating!
   location: "Lohmar, Germany"
   links:
     - label: Email
