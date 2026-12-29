@@ -1,6 +1,6 @@
 ---
 title: "Ääzebär&shy;treiben Anno Pief"
-excerpt: "Fotos vom Ääzebärtreiben 2002."
+excerpt: "Fotos vom Ääzebärtreiben aus unbekannten Jahren."
 categories:
   - aktuelles
 tags:
