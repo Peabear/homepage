@@ -6,8 +6,8 @@ categories:
 tags:
   - spende
 header:
-  teaser: /assets/images/danke.jpg
-  overlay_image: /assets/images/danke.jpg
+  teaser: /assets/images/danke.png
+  overlay_image: /assets/images/danke.png
   overlay_filter: 0.5 # Darkens the image (0.1 to 1.0) to keep the text readable
 ---
 
