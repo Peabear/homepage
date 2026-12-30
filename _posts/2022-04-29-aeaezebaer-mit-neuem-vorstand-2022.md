@@ -4,7 +4,6 @@ excerpt: "Auf der Mitglieder&shy;versammlung wurde heute ein neuer Vorstand gewÃ
 categories:
   - aktuelles
 tags:
-  - vereinsintern
   - vorstand
 ---
 
