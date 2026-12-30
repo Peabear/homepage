@@ -10,10 +10,9 @@
 - Used categories: `aktuelles`
 - Used tags
   - `ääzebärtreiben`: Posts über das Ääzebärtreiben
-  - `ankündigung`: Posts über Ankündigungen, dass etwas andere passieren wird
+  - `ankündigung`: Posts über Ankündigungen, dass etwas anderes passieren wird
   - `ehrung`: Posts über Ehrungen
   - `spende`: Posts über Spenden des Ääzebärs
-  - `vereinsintern`: Posts über Vereinsinterna, z.B. Jahreshauptversammlung
   - `vorstand`: Posts über Veränderungen des Vorstands
 
 
@@ -31,36 +30,44 @@
   - It is deployed on every push to the `main` branch (production)
   - For testing, it can be deployed manually from feature branches  
     Note: the branch must be explicitly mentioned in `github-pages` environment
-  - The incoming donations are summed an stored in configfile [peabear.yml](_data/peabear.yml) by [calculate-income.rb](exclude/calculate-income.rb)
-  - The site-parameters in the generated `llms-full.txt` are substituted by [postprocess_and_validate_llms_full.rb](exclude/postprocess_and_validate_llms_full.rb). Additionally, it is ensured that no site-parameter is contained in the file
-  - The published files and directories are validated using the Ruby script [validate-published-files.rb](exclude/validate-published-files.rb)
-  - Markdown files are validated to avoid `€` and the usage of `Euro` as currency using the Ruby script [validate-eur.rb](exclude/validate-eur.rb)
-  - The generated HTML pages are validated by `html-proofer` using the Ruby script [validate-html.rb](exclude/validate-html.rb)   
+  - The incoming donations are summed an stored in configfile [peabear.yml](_data/peabear.yml) by [calculate-income.rb](exclude/scripts/calculate-income.rb)
+  - The Ruby version is validated with script [validate-ruby-version.sh](exclude/scripts/validate-ruby-version.sh) (see below)
+  - The site-parameters in the generated `llms-full.txt` are substituted by [postprocess-and-validate-llms-full.rb](exclude/scripts/postprocess-and-validate-llms-full.rb). Additionally, it is ensured that no site-parameter is contained in the file
+  - The rules in [robots.txt]{.robots.txt} are validated using the Ruby script [validate-robots-txt.rb](exclude/scripts/validate-robots-txt.rb)
+  - The published files and directories are validated using the Ruby script [validate-published-files.rb](exclude/scripts/validate-published-files.rb)
+  - Markdown files are validated to avoid `€` and the usage of `Euro` as currency using the Ruby script [validate-eur.rb](exclude/scripts/validate-eur.rb)
+  - The generated HTML pages are validated by `html-proofer` using the Ruby script [validate-html.rb](exclude/scripts/validate-html.rb)   
+- Versions of `Ruby gems` and `Github Actions` are checked and updated with Dependabot **[dependabot.yml](.github/dependabot.yml)** regularly 
+- Version of `Ruby` is checked with **[ruby-validator.yml](.github/workflows/ruby-validator.yml)** regularly 
+  - Script [validate-ruby-version.sh](exclude/scripts/validate-ruby-version.sh) the latest `Ruby` version of the github action `ruby/setup-ruby` and compares it to [.ruby-version](.ruby-version)
 - Local development:
-  - Use **[start_local.sh](./start_local.sh)** to start server locally! `./start_local.sh`  
-    - Calculate donations: `bundle exec ruby exclude/calculate-income.rb`
+  - Use **[start-local.sh](./start-local.sh)** to start server locally! `./start-local.sh`  
+    - Calculate donations: `bundle exec ruby exclude/scripts/calculate-income.rb`
     - Clean jekyll build  `bundle exec jekyll clean`
     - Build pages and start the server `bundle exec jekyll serve --livereload`
-  - Use **[validate_local.sh](./validate_local.sh)** to execute local validation: `./validate_local.sh`   
+  - Use **[validate-local.sh](./validate-local.sh)** to execute local validation: `./validate-local.sh`   
     ⚠️ **Attention**: site must have been built before, some scripts might fail locally
-    - Postpocess `llms-full.txt`: `bundle exec ruby exclude/postprocess_and_validate_llms_full.rb`
-    - Validate published files in `_site`: `bundle exec ruby exclude/validate-published-files.rb`
-    - Validate EUR in provided markdown files: `bundle exec ruby exclude/validate-eur.rb`
-    - Validate HTML: `bundle exec ruby exclude/validate-html.rb --swap-localhost`
-- Versions of `Ruby gems` and `Github Actions` are checked and updated with Dependabot **[dependabot.yml](.github/dependabot.yml)**
-- Version of `Ruby` is checked with **[ruby_validator.yml](.github/workflows/ruby_validator.yml)**
-  - Script [validate_ruby_version.sh](.github/scripts/validate_ruby_version.sh) the latest `Ruby` version of the github action `ruby/setup-ruby` and compares it to [.ruby-version](.ruby-version)
+    - Validate `Ruby`: `./exclude/scripts/validate-ruby-version.sh`
+    - Postpocess `llms-full.txt`: `bundle exec ruby exclude/scripts/postprocess-and-validate-llms-full.rb`
+    - Validate [robots.txt]{.robots.txt}: `bundle exec ruby exclude/scripts/validate-robots-txt.rb`
+    - Validate published files in `_site`: `bundle exec ruby exclude/scripts/validate-published-files.rb`
+    - Validate EUR in provided markdown files: `bundle exec ruby exclude/scripts/validate-eur.rb`
+    - Validate HTML: `bundle exec ruby exclude/scripts/validate-html.rb --swap-localhost`
+
 
 
 ## 🌐 Web Access, SEO, and LLM Optimization
 - The website is available at:
-  - [https://peabear.github.io/homepage//](https://peabear.github.io/homepage/)
+  - [https://aeaezebaer-lohmar.de](https://aeaezebaer-lohmar.de)
+  - [https://www.aeaezebaer-lohmar.de](https://www.aeaezebaer-lohmar.de)
+  - [https://peabear.github.io/homepage](https://peabear.github.io/homepage)
 - Important links:
-  - [llms.txt](https://peabear.github.io/homepage/llms.txt) 
-  - [llms-full.txt](https://peabear.github.io/homepage/llms-full.txt) 
-  - [robots.txt](https://peabear.github.io/homepage/robots.txt)
-  - [feed.xml](https://peabear.github.io/homepage/feed.xml)
-  - [sitemap.xml](https://peabear.github.io/homepage/sitemap.xml)
+  - [llms.txt](https://aeaezebaer-lohmar.de/llms.txt) 
+  - [llms-full.txt](https://aeaezebaer-lohmar.de/llms-full.txt) 
+  - [robots.txt](https://aeaezebaer-lohmar.de/robots.txt)
+  - [feed.xml](https://aeaezebaer-lohmar.de/feed.xml)
+  - [sitemap.xml](https://aeaezebaer-lohmar.de/sitemap.xml)
+  - [site.webmanifest](https://aeaezebaer-lohmar.de/site.webmanifest)
 - SEO, and LLM Optimization:
   - The plugin `jekyll-llm` builds the Markdown sidecars and links the HTML pages to them
   - [llms.txt](llms.txt) and [llms-full.txt](llms-full.txt) are built explicitly without plugin; [llms.txt](llms.txt) links to both the HTML pages and the Markdown sidecars
@@ -68,6 +75,10 @@
   - The plugin `jekyll-seo-tag` adds metadata, Open Graph tags, and JSON-LD structured data
   - The RSS Feed is provided by `jekyll-feed`
   - The sitemap is provided by `jekyll-sitemap`
+- DNS
+  - A‑Records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`
+  - AAAA-Records: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153` and `2606:50c0:8003::153`
+  - CNAME-Records: from `www` to `peabear.github.io`
 
 
 ## 🔗 Useful Links

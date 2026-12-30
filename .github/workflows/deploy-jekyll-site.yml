@@ -43,8 +43,11 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v6
 
+      - name: Run Ruby version validation
+        run: ./exclude/scripts/validate-ruby-version.sh
+
       - name: Calculate income
-        run: bundle exec ruby exclude/calculate-income.rb
+        run: bundle exec ruby exclude/scripts/calculate-income.rb
 
       - name: Build with Jekyll
         run: bundle exec jekyll build
@@ -52,17 +55,20 @@ jobs:
           JEKYLL_ENV: production
 
       - name: Postprocess and validate llms-full.txt
-        run: bundle exec ruby exclude/postprocess_and_validate_llms_full.rb
+        run: bundle exec ruby exclude/scripts/postprocess-and-validate-llms-full.rb
+
+      - name: Validate robots.txt
+        run: bundle exec ruby exclude/scripts/validate-robots-txt.rb
 
       - name: Validate published files and directories
-        run: bundle exec ruby exclude/validate-published-files.rb
+        run: bundle exec ruby exclude/scripts/validate-published-files.rb
 
       - name: Validate EUR
-        run: bundle exec ruby exclude/validate-eur.rb
+        run: bundle exec ruby exclude/scripts/validate-eur.rb
 
       - name: Validate HTML
         if: ${{ github.event.inputs.skip_html_validation != 'true' }}
-        run: bundle exec ruby exclude/validate-html.rb
+        run: bundle exec ruby exclude/scripts/validate-html.rb
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
