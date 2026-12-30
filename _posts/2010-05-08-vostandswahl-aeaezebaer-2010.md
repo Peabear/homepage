@@ -4,7 +4,6 @@ excerpt: "Auf der Mitglieder&shy;versammlung wurde ein neuer Vorstand gewählt."
 categories:
   - aktuelles
 tags:
-  - vereinsintern
   - vorstand
 ---
 
