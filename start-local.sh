@@ -33,7 +33,7 @@ echo -e "${GREEN}[SUCCESS] Ruby version verified ($CURRENT_VERSION).${NC}"
 
 # Execute: calculate income
 echo -e "${BLUE}Execute exclude/calculate-income.rb${NC}\n"
-bundle exec ruby exclude/calculate-income.rb
+bundle exec ruby exclude/scripts/calculate-income.rb
 
 # Clean build
 echo -e "${BLUE}Clean Jekyll build...${NC}\n"

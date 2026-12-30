@@ -16,7 +16,7 @@ Hinweis: Ordner mit weiteren Bildern kannen in [.gitignore (dieser Link klappt n
 
 ## Posts
 
-- Es wurden Spenden, Ehrungen, Ääzebärtreiben (inkl. Ankündigung) sowie Mitglieder- und Jahreshauptversammlungseinladungen übernommen
+- Es wurden Spenden, Ehrungen und Ääzebärtreiben (inkl. Ankündigung) übernommen
 - Der Kommentar "Foto-Gallerie vorhanden" bedeutet, dass es noch viele weitere Fotos gibt, die ich so nicht übernommen habe, weil es zu viele Daten geworden wären. Da müssen wir uns noch etwas überlegen
 
 | Name | Peabear | Kommentar |
