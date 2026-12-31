@@ -3,8 +3,8 @@ subtitle: "Fastelovend mit Hätz un Haltung &ndash; Brauchtum erleben und Jutes 
 description: "Der Ääzebär e.V. Lohmar ist ein gemeinnütziger Verein. Wir sammeln Spenden und unterstützen verschiedene lokale, wohltätige sowie gemeinnützige Initiativen direkt hier in Lohmar."
 og_image: /assets/images/ab-logo_w.png # image used when sharing links. Can be a logo or portrait. ATTENTION: also check og_image when updating!
 
-url: "https://aeaezebaer-lohmar.de" # ATTENTION: Also check social-links when changing!
-baseurl: "" # ATTENTION: check links within this config (e.g. in footer and social-links) when changing!
+url: "https://aeaezebaer-lohmar.de"
+baseurl: "" # ATTENTION: check links within this config (e.g. in footer) when changing!
 
 minimal_mistakes_skin: "aqua" # "default" "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 theme_color: "#1A6FB0" # menu color of the "aqua" skin
@@ -87,7 +87,7 @@ defaults:
       author_profile: true
 
 # site properties
-email: vorstand@aeaezebaer.de # ATTENTION: Also check mail adress in author-info when changing!
+email: vorstand@aeaezebaer-lohmar.de # ATTENTION: Also check mail adress in author-info when changing!
 
 author:
   name: "Ääzebär e.V. Lohmar"
@@ -97,7 +97,7 @@ author:
   links:
     - label: Email
       icon: "fas fa-square-envelope"
-      url: "mailto:vorstand@aeaezebaer.de" # ATTENTION: Also check mail adress in site properties when changing!
+      url: "mailto:vorstand@aeaezebaer-lohmar.de" # ATTENTION: Also check mail adress in site properties when changing!
     - label: Facebook
       icon: "fab fa-fw fa-facebook"
       url: "https://www.facebook.com/Aeaezebaer/" # ATTENTION: Also check social-links when changing!
@@ -106,10 +106,9 @@ social:
   name: "Ääzebär e.V. Lohmar"
   links:
   - "https://www.facebook.com/Aeaezebaer/"  # ATTENTION: Also check author_links when changing!
-  - "https://peabear.github.io/homepage"  # ATTENTION: Also check url and baseurl when changing!
 
 atom_feed: 
   hide: true # not rendered anyway as long as search is active. So I put RSS feed to footer explicitly
 
 footer:
-  extra_footer_content: '© 2008 - 2026 Ääzebär e.V. Lohmar &#124; <a href="/feed.xml"><i class="fas fa-square-rss" style="color: #ee802f;"></i> RSS Feed</a> &#124; <a href="/legal/"><i class="fas fa-scale-balanced"></i> Impressum und Datenschutzerklärung</a>'
+  extra_footer_content: '© 2008 - 2027 Ääzebär e.V. Lohmar &#124; <a href="/feed.xml"><i class="fas fa-square-rss" style="color: #ee802f;"></i> RSS Feed</a> &#124; <a href="/legal/"><i class="fas fa-scale-balanced"></i> Impressum und Datenschutzerklärung</a>'
