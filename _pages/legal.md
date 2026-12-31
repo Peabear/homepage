@@ -50,7 +50,7 @@ Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:
 c/o Harald Köppen  
 Scharrenbroicher Straße 61b  
 51503 Rösrath  
-E-Mail: [{{ site.email }}](mailto:{{ site.email }})  
+E-Mail: [{{ site.email }}](mailto:{{ site.email }})
 
 ### 3. Bereitstellung der Website (Hosting durch GitHub Pages)
 Unsere Website wird auf den Servern von GitHub Inc. (88 Colin P. Kelly Jr. St, San Francisco, CA 94107, USA) im Rahmen von "GitHub Pages" gehostet. 
@@ -58,14 +58,15 @@ Unsere Website wird auf den Servern von GitHub Inc. (88 Colin P. Kelly Jr. St, S
 Beim Aufruf dieser Website erfasst GitHub automatisch Informationen, die Ihr Browser übermittelt. Dies ist technisch notwendig, um Ihnen die Website anzuzeigen und die Stabilität und Sicherheit der Server zu gewährleisten (Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO). Dazu gehören:
 - IP-Adresse des zugreifenden Rechners
 - Datum und Uhrzeit des Abrufs
-- Name und URL der abrufenen Datei
+- Name und URL der abgerufenen Datei
 - Website, von der aus der Zugriff erfolgt (Referrer-URL)
 - Verwendeter Browser und ggf. das Betriebssystem Ihres Rechners
 
-GitHub ist für die Einhaltung der DSGVO zertifiziert (EU-US Data Privacy Framework). Die Datenschutzerklärung von GitHub finden Sie unter: [https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)
-
+GitHub ist für die Einhaltung der DSGVO zertifiziert (EU-US Data Privacy Framework). Die Datenschutzerklärung von GitHub finden Sie unter [https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)
 ### 4. Kontaktaufnahme per E-Mail
-Wenn Sie uns per E-Mail Anfragen zukommen lassen, werden Ihre Angaben aus der E-Mail inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter. 
+Wenn Sie uns per E-Mail Anfragen zukommen lassen, werden Ihre Angaben aus der E-Mail inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.
+
+Für die technische Bereitstellung und Abwicklung unseres E-Mail-Verkehrs (Versand, Empfang und Weiterleitung) nutzen wir den Dienstleister Migadu-Services GmbH (Schweiz) mit Serverstandorten innerhalb der Europäischen Union (Frankreich). Weitere Informationen zum Datenschutz bei Migadu finden Sie unter [Migadu - Privacy Policy, Data Processing and Protection](https://www.migadu.com/privacy/)
 
 Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO).
 
@@ -82,7 +83,7 @@ Wir haben mit Meta eine Vereinbarung über die gemeinsame Verantwortlichkeit ges
 **Wichtiger Hinweis zum Datenabfluss und KI-Training:**  
 Wir weisen darauf hin, dass die Daten der Nutzer beim Besuch der Meta-Plattformen in Drittstaaten außerhalb der Europäischen Union (insbesondere in die USA) übertragen und dort verarbeitet werden können. Zudem behält sich Meta gemäß seinen Nutzungsbedingungen vor, öffentlich zugängliche Inhalte, Interaktionen und Daten für das Training von Systemen künstlicher Intelligenz (KI) zu nutzen. Auf diese Datenverarbeitungen durch Meta haben wir keinen Einfluss.
 
-Weitere Informationen zur Datenverarbeitung durch Meta finden Sie in der Datenschutzrichtlinie von Meta unter: [https://www.facebook.com/about/privacy](https://www.facebook.com/about/privacy/)
+Weitere Informationen zur Datenverarbeitung durch Meta finden Sie in der Datenschutzrichtlinie von Meta unter [https://www.facebook.com/about/privacy](https://www.facebook.com/about/privacy/)
 
 ### 7. Rechte der betroffenen Personen
 Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf:
